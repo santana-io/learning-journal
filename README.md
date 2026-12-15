@@ -1,30 +1,51 @@
 # My IT Learning Journal
-Introductory note for my 72-week IT and DevSecOps journey
 
+```
+paul@spokane:~$ pwd
+/barber/help-desk/sysadmin/azure-admin/cloud-security-engineer
+```
+
+Documenting my journey from barbering into IT, DevSecOps and Cloud Security.
+
+---
 
 ## About Me
 
-I'm a professional barber with 18 years of Barbering experience transitioning into a career in information technology, with the long-term goal of working in DevSecOps or Cloud Security.
+I'm a professional barber with 18 years of experience, transitioning into information technology. My long-term goal is to work in **DevSecOps or Cloud Security**.
 
-I'm following a structured 72-week learning roadmap to build practical skills in IT support, networking, systems administration, cybersecurity, and DevOps.
+Running my own chair for nearly two decades taught me how to listen, stay calm under pressure, and solve problems for people in real time. I'm bringing those skills into IT and backing them with technical depth.
 
-## Purpose of This Repository
+I'm following a structured **roadmap** to build practical skills in IT support, networking, systems administration, cybersecurity and DevOps.
 
-This repository will document my learning journey, including:
+## Career Path
 
-- Technical concepts I'm studying
-- Hands-on exercises and troubleshooting practice
-- Problems I've encountered and how I solved them
-- Skills and milestones I've completed
+| Stage | Role |
+|---|---|
+| ✅ Done | Barber (18 years) |
+| 🔄 Now | Help Desk / IT Support (CompTIA A+ in progress) |
+| ⏭️ Next | Jr. Sysadmin · Azure Admin · Cloud Support |
+| 🎯 Goal | Cloud Security Engineer / DevSecOps |
+
+## What You'll Find Here
+
+- **Technical concepts** I'm studying, explained in my own words
+- **Hands-on labs** and troubleshooting practice
+- **Problems I ran into** and how I solved them
+- **Milestones and skills** as I complete them
 
 ## Current Progress
 
-## Current Progress
+### Week 4: Introduction to Linux and the Command Line
 
-**Week 4 — Introduction to Linux and the Command Line**
-
-I'm learning how Linux works, how virtual machines allow me to run a separate operating system on my computer, and how snapshots help me recover from mistakes. I'm also learning to use the Linux terminal to navigate directories, create and manage files, and perform everyday tasks using commands instead of a graphical interface.
+- How Linux works, and how **virtual machines** let me run a separate operating system on my own computer
+- Using **snapshots** to roll back when I break something
+- Working in the **terminal**: navigating directories, creating and managing files, and doing everyday tasks with commands instead of a graphical interface
 
 ## My Goal
 
-To develop real-world technical skills, build a portfolio demonstrating my progress, and successfully transition into an IT career.
+Build real-world technical skills, create a portfolio that shows my progress, and make a successful move into an IT career.
+
+## Connect
+
+- LinkedIn: [YOUR LINKEDIN URL]
+- GitHub: [github.com/santana-io](https://github.com/santana-io)
