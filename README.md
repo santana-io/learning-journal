@@ -47,5 +47,5 @@ Build real-world technical skills, create a portfolio that shows my progress, an
 
 ## Connect
 
-- LinkedIn: [YOUR LINKEDIN URL]
+- LinkedIn: [www.linkedin.com/in/pssantana](www.linkedin.com/in/pssantana)
 - GitHub: [github.com/santana-io](https://github.com/santana-io)
